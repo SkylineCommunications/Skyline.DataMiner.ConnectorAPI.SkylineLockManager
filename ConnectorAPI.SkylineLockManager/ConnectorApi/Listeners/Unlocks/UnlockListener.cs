@@ -38,7 +38,7 @@
 				ReportUnlockedObjects(unlockedObjectIds);
 			};
 
-			parameter.StartValueMonitor(sourceId, monitorAction);
+			parameter.StartValueMonitor(sourceId, monitorAction, includeCurrentValues: true);
 
 			Log($"Started monitor for Skyline Lock Manager element '{parameter.Element.Name}' parameter {parameter.Id}");
 		}
